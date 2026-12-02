@@ -1,0 +1,1 @@
+1538682ab626d0acdc41b330a1cb2cbc0e9bf1b173b7ee953896f2e1d6175fcd  evidence/cloud_operations_report.json

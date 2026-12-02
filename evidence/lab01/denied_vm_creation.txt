@@ -1,0 +1,2 @@
+ERROR: RBAC DENIED: analyst lacks permission write on group:rg-icdfa-lab
+Exit code: 3

@@ -1,0 +1,19 @@
+{
+  "alerts": [
+    {
+      "resource": "vm-demo",
+      "rule": "high-cpu",
+      "threshold": 85,
+      "time": "2026-12-02T13:45:14+00:00",
+      "value": 86
+    },
+    {
+      "resource": "vm-demo",
+      "rule": "high-cpu",
+      "threshold": 85,
+      "time": "2026-12-02T13:45:14+00:00",
+      "value": 94
+    }
+  ],
+  "count": 2
+}

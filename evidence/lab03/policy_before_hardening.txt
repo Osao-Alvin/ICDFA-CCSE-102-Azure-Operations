@@ -1,0 +1,17 @@
+{
+  "checked": 3,
+  "findings": [
+    {
+      "control": "storage-private",
+      "finding": "Public access enabled",
+      "resource": "sticdfalab"
+    },
+    {
+      "control": "storage-https",
+      "finding": "HTTPS not enforced",
+      "resource": "sticdfalab"
+    }
+  ],
+  "findings_count": 2,
+  "simulation": true
+}

@@ -1,0 +1,10 @@
+{
+  "rg-icdfa-lab": {
+    "location": "local-linux",
+    "locked": false,
+    "tags": {
+      "environment": "training",
+      "owner": "Student"
+    }
+  }
+}

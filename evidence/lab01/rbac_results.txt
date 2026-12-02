@@ -1,0 +1,14 @@
+=== READ PERMISSION ===
+{
+  "action": "read",
+  "permitted": true,
+  "scope": "group:rg-icdfa-lab",
+  "user": "analyst"
+}
+=== WRITE PERMISSION ===
+{
+  "action": "write",
+  "permitted": false,
+  "scope": "group:rg-icdfa-lab",
+  "user": "analyst"
+}

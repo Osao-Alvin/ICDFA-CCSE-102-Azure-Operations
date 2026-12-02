@@ -1,0 +1,9 @@
+=== HTTP HEALTH CHECK ===
+HTTP/1.0 200 OK
+Server: BaseHTTP/0.6 Python/3.14.4
+Date: Wed, 02 Dec 2026 13:30:44 GMT
+Content-Type: application/json
+Content-Length: 107
+
+{"status": "healthy", "system": "CCSE-102 local Linux service", "time": "2026-12-02T13:30:44.081645+00:00"}=== LISTENING SOCKET ===
+LISTEN 0      5          127.0.0.1:8090      0.0.0.0:*

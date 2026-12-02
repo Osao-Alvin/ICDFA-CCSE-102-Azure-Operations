@@ -1,0 +1,200 @@
+{
+  "count": 37,
+  "recent_events": [
+    {
+      "action": "group-lock",
+      "actor": "student-admin",
+      "detail": "rg-icdfa-lab",
+      "outcome": "ok",
+      "time": "2026-12-02T12:55:04+00:00"
+    },
+    {
+      "action": "group-unlock",
+      "actor": "student-admin",
+      "detail": "rg-icdfa-lab",
+      "outcome": "ok",
+      "time": "2026-12-02T12:55:26+00:00"
+    },
+    {
+      "action": "vm-create",
+      "actor": "student-admin",
+      "detail": "vm-demo",
+      "outcome": "ok",
+      "time": "2026-12-02T13:01:36+00:00"
+    },
+    {
+      "action": "vm-start",
+      "actor": "student-admin",
+      "detail": "vm-demo",
+      "outcome": "ok",
+      "time": "2026-12-02T13:01:46+00:00"
+    },
+    {
+      "action": "nsg-create",
+      "actor": "student-admin",
+      "detail": "nsg-demo",
+      "outcome": "ok",
+      "time": "2026-12-02T13:02:09+00:00"
+    },
+    {
+      "action": "nsg-rule",
+      "actor": "student-admin",
+      "detail": "nsg-demo",
+      "outcome": "ok",
+      "time": "2026-12-02T13:02:30+00:00"
+    },
+    {
+      "action": "nsg-test",
+      "actor": "student-admin",
+      "detail": {
+        "decision": "allow",
+        "name": "nsg-demo",
+        "port": 22,
+        "source": "192.168.56.20"
+      },
+      "outcome": "ok",
+      "time": "2026-12-02T13:03:12+00:00"
+    },
+    {
+      "action": "nsg-test",
+      "actor": "student-admin",
+      "detail": {
+        "decision": "deny",
+        "name": "nsg-demo",
+        "port": 22,
+        "source": "203.0.113.20"
+      },
+      "outcome": "ok",
+      "time": "2026-12-02T13:03:24+00:00"
+    },
+    {
+      "action": "nsg-test",
+      "actor": "student-admin",
+      "detail": {
+        "decision": "allow",
+        "name": "nsg-demo",
+        "port": 22,
+        "source": "192.168.56.20"
+      },
+      "outcome": "ok",
+      "time": "2026-12-02T13:03:34+00:00"
+    },
+    {
+      "action": "nsg-test",
+      "actor": "student-admin",
+      "detail": {
+        "decision": "deny",
+        "name": "nsg-demo",
+        "port": 22,
+        "source": "203.0.113.20"
+      },
+      "outcome": "ok",
+      "time": "2026-12-02T13:03:34+00:00"
+    },
+    {
+      "action": "nsg-rule",
+      "actor": "student-admin",
+      "detail": "nsg-demo",
+      "outcome": "ok",
+      "time": "2026-12-02T13:05:30+00:00"
+    },
+    {
+      "action": "nsg-remove",
+      "actor": "student-admin",
+      "detail": "nsg-demo",
+      "outcome": "ok",
+      "time": "2026-12-02T13:05:52+00:00"
+    },
+    {
+      "action": "nsg-rule",
+      "actor": "student-admin",
+      "detail": "nsg-demo",
+      "outcome": "ok",
+      "time": "2026-12-02T13:34:35+00:00"
+    },
+    {
+      "action": "nsg-remove",
+      "actor": "student-admin",
+      "detail": "nsg-demo",
+      "outcome": "ok",
+      "time": "2026-12-02T13:35:01+00:00"
+    },
+    {
+      "action": "storage-create",
+      "actor": "student-admin",
+      "detail": "sticdfalab",
+      "outcome": "ok",
+      "time": "2026-12-02T13:37:24+00:00"
+    },
+    {
+      "action": "storage-set",
+      "actor": "student-admin",
+      "detail": "sticdfalab",
+      "outcome": "ok",
+      "time": "2026-12-02T13:37:34+00:00"
+    },
+    {
+      "action": "storage-set",
+      "actor": "student-admin",
+      "detail": "sticdfalab",
+      "outcome": "ok",
+      "time": "2026-12-02T13:38:00+00:00"
+    },
+    {
+      "action": "blob-upload",
+      "actor": "student-admin",
+      "detail": "sticdfalab/operations-file",
+      "outcome": "ok",
+      "time": "2026-12-02T13:39:09+00:00"
+    },
+    {
+      "action": "blob-upload",
+      "actor": "student-admin",
+      "detail": "sticdfalab/operations-file",
+      "outcome": "ok",
+      "time": "2026-12-02T13:39:54+00:00"
+    },
+    {
+      "action": "backup-create",
+      "actor": "student-admin",
+      "detail": "known-good",
+      "outcome": "ok",
+      "time": "2026-12-02T13:41:39+00:00"
+    },
+    {
+      "action": "vm-stop",
+      "actor": "student-admin",
+      "detail": "vm-demo",
+      "outcome": "ok",
+      "time": "2026-12-02T13:42:09+00:00"
+    },
+    {
+      "action": "backup-restore",
+      "actor": "student-admin",
+      "detail": "known-good",
+      "outcome": "ok",
+      "time": "2026-12-02T13:42:32+00:00"
+    },
+    {
+      "action": "backup-restore",
+      "actor": "student-admin",
+      "detail": "known-good",
+      "outcome": "ok",
+      "time": "2026-12-02T13:42:41+00:00"
+    },
+    {
+      "action": "monitor-rule",
+      "actor": "student-admin",
+      "detail": "high-cpu",
+      "outcome": "ok",
+      "time": "2026-12-02T13:45:06+00:00"
+    },
+    {
+      "action": "monitor-sample",
+      "actor": "student-admin",
+      "detail": 4,
+      "outcome": "ok",
+      "time": "2026-12-02T13:45:14+00:00"
+    }
+  ]
+}

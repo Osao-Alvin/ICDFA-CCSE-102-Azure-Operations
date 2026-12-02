@@ -1,0 +1,21 @@
+=== BLOB UPLOAD ===
+{
+  "bytes": 409,
+  "sha256": "c067bc4c4808c9543f5c295cd5b41364b2705f7e2c6039394230589a1cf934f3",
+  "uploaded_at": "2026-12-02T13:39:54+00:00"
+}
+=== INTEGRITY VERIFICATION ===
+{
+  "actual": "c067bc4c4808c9543f5c295cd5b41364b2705f7e2c6039394230589a1cf934f3",
+  "expected": "c067bc4c4808c9543f5c295cd5b41364b2705f7e2c6039394230589a1cf934f3",
+  "integrity_ok": true,
+  "name": "operations-file"
+}
+=== BLOB INVENTORY ===
+{
+  "operations-file": {
+    "bytes": 409,
+    "sha256": "c067bc4c4808c9543f5c295cd5b41364b2705f7e2c6039394230589a1cf934f3",
+    "uploaded_at": "2026-12-02T13:39:54+00:00"
+  }
+}

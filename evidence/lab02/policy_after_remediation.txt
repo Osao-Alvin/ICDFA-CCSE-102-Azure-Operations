@@ -1,0 +1,6 @@
+{
+  "checked": 2,
+  "findings": [],
+  "findings_count": 0,
+  "simulation": true
+}

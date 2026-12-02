@@ -1,0 +1,5 @@
+{
+  "note": "Inventory only; uploaded blob files are not reverted.",
+  "restored": "known-good",
+  "verified": true
+}

@@ -1,0 +1,4 @@
+Backup: known-good
+Checksum: 17c66b75197d25f4794d1b595b76d295fcbd9557a40f9d0e2f7a16323cc42527
+Path: workspace/backups/known-good.json
+-rw-rw-r-- 1 nana nana 1.8K Dec  2 16:41 workspace/backups/known-good.json

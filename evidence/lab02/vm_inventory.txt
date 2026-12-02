@@ -1,0 +1,9 @@
+{
+  "vm-demo": {
+    "created_at": "2026-12-02T13:01:36+00:00",
+    "group": "rg-icdfa-lab",
+    "os": "Ubuntu (simulated record)",
+    "size": "B1s",
+    "state": "running"
+  }
+}

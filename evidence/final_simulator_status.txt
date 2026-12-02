@@ -1,0 +1,11 @@
+{
+  "groups": [
+    "rg-icdfa-lab"
+  ],
+  "monitor_rules": 1,
+  "networks": 1,
+  "notice": "No Azure resources are created.",
+  "storage_accounts": 1,
+  "subscription": "ICDFA-SIM-001",
+  "vms": 1
+}

@@ -1,0 +1,14 @@
+{
+  "nsg-demo": {
+    "default": "deny",
+    "group": "rg-icdfa-lab",
+    "rules": [
+      {
+        "decision": "allow",
+        "port": 22,
+        "priority": 100,
+        "source": "192.168.56.0/24"
+      }
+    ]
+  }
+}
